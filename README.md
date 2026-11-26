@@ -4,7 +4,7 @@ A Telegram bot for tracking daily mood. My first project built with Aiogram 3 an
 
 ## 🛠️ Tech Stack
 * Python 3
-* Aiogram 3 (asynchronous framework for Telegram bots)
+* Aiogram 3
 * SQLite3 (built-in database with relational tables for users and moods)
 
 ## 🚀 Features
