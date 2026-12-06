@@ -17,7 +17,7 @@ A Telegram bot for tracking daily mood. My first project built with Aiogram 3 an
 * **Statistics & Analytics:**
   * View the last logged mood.
   * View the average mood for the last 7 days.
-  * View overall stats (total days logged, all-time average, and dynamic mood emojis).
+  * View overall stats.
 * **Robust Error Handling:** Prevents crashes (`NoneType` errors) when data is missing or users interact with buttons without registering.
 
 ## 📂 Project Structure
