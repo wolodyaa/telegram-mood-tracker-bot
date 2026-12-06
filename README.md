@@ -5,7 +5,7 @@ A Telegram bot for tracking daily mood. My first project built with Aiogram 3 an
 ## 🛠️ Tech Stack
 * Python 3
 * Aiogram 3
-* SQLite3 (built-in database with relational tables for users and moods)
+* SQLite3
 
 ## 🚀 Features
 * **User Registration:** Saves users to a separate `users` table to provide personalized greetings and track registration dates.
